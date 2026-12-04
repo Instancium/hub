@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "alg": "ed25519",
+  "kid": "release-2026-11",
+  "product": "Instancium.Catalog",
+  "version": "1.0.0",
+  "issuedAt": "2026-12-04T15:36:53.8127394+00:00",
+  "artifacts": [
+    {
+      "path": "catalog.json",
+      "sha256": "42741cce9aff296d68be94fcaec65c5a194372df66dfa8e458acc552f56046f3",
+      "size": 903
+    }
+  ]
+}

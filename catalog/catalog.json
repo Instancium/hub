@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "issuedAt": "2026-12-04T15:36:39.6615901+00:00",
+  "revision": 1,
+  "entries": [
+    {
+      "id": "instant-ai-gate",
+      "displayName": "InstantAIGate",
+      "description": "Local AI inference gateway with SignalR transport and chat/map-reduce APIs.",
+      "type": "app",
+      "visibility": "public",
+      "channel": "stable",
+      "latestVersion": "1.9.0-rc.2",
+      "manifestUrl": "https://github.com/Instancium/instant-ai-gate/releases/download/v1.9.0-rc.2/manifest.json",
+      "signatureUrl": "https://github.com/Instancium/instant-ai-gate/releases/download/v1.9.0-rc.2/manifest.sig",
+      "manifestSha256": "6f6b3660f674e3f4c97c1360d9b1e9258b96d0d60f3435f7a9be12e8812d4b77",
+      "executable": "InstantAIGate.Server.exe",
+      "launchProfile": "background-no-console",
+      "hardwareProfile": "any",
+      "dependencies": []
+    }
+  ]
+}
