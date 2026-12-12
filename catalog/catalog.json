@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "issuedAt": "2026-12-12T11:01:06.9224807+00:00",
-  "revision": 3,
+  "issuedAt": "2026-12-12T16:32:34.0050011+00:00",
+  "revision": 4,
   "entries": [
     {
       "id": "instant-ai-gate",
@@ -10,10 +10,10 @@
       "type": "app",
       "visibility": "public",
       "channel": "stable",
-      "latestVersion": "1.9.1",
-      "manifestUrl": "https://github.com/Instancium/instant-ai-gate/releases/download/v1.9.1/manifest.json",
-      "signatureUrl": "https://github.com/Instancium/instant-ai-gate/releases/download/v1.9.1/manifest.sig",
-      "manifestSha256": "5cee144a2d87802dae8a8abbb06f532a5b4a188c1fec4b047b0307d294393ee8",
+      "latestVersion": "1.10.0",
+      "manifestUrl": "https://github.com/Instancium/instant-ai-gate/releases/download/v1.10.0/manifest.json",
+      "signatureUrl": "https://github.com/Instancium/instant-ai-gate/releases/download/v1.10.0/manifest.sig",
+      "manifestSha256": "7034d6d5a64f55bbe4d94af9690b60ceb28bde00d31f4fc9e10a4016df16e11c",
       "executable": "InstantAIGate.Server.exe",
       "launchProfile": "background-no-console",
       "hardwareProfile": "any",
