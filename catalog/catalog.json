@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
-  "issuedAt": "2026-12-15T12:10:07.880377+00:00",
-  "revision": 7,
+  "issuedAt": "2026-12-15T17:30:28.0193582+00:00",
+  "revision": 8,
   "entries": [
+    {
+      "id": "instancium-argon",
+      "displayName": "Instancium Argon",
+      "description": "Private local-first AI desktop workbench with offline chat, Markdown memory, Airlock secret scrubber, and Zero-Egress privacy controls.",
+      "type": "app",
+      "visibility": "public",
+      "channel": "stable",
+      "latestVersion": "1.3.0",
+      "manifestUrl": "https://github.com/Instancium/Argon/releases/download/v1.3.0/manifest.json",
+      "signatureUrl": "https://github.com/Instancium/Argon/releases/download/v1.3.0/manifest.sig",
+      "manifestSha256": "fcdd3812270bd7a0b78c9a004c5244396d1aa9acd9934022e8769319f4463a32",
+      "executable": "Instancium.Argon.exe",
+      "launchProfile": "gui",
+      "hardwareProfile": "any",
+      "dependencies": [
+        {
+          "id": "instant-ai-gate",
+          "minVersion": "1.11.0",
+          "whenHardware": "any"
+        }
+      ]
+    },
     {
       "id": "instant-ai-gate",
       "displayName": "InstantAIGate",
