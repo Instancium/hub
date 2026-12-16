@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "issuedAt": "2026-12-15T17:30:28.0193582+00:00",
-  "revision": 8,
+  "issuedAt": "2026-12-16T17:57:20.6782544+00:00",
+  "revision": 9,
   "entries": [
     {
       "id": "instancium-argon",
@@ -10,10 +10,10 @@
       "type": "app",
       "visibility": "public",
       "channel": "stable",
-      "latestVersion": "1.3.0",
-      "manifestUrl": "https://github.com/Instancium/Argon/releases/download/v1.3.0/manifest.json",
-      "signatureUrl": "https://github.com/Instancium/Argon/releases/download/v1.3.0/manifest.sig",
-      "manifestSha256": "fcdd3812270bd7a0b78c9a004c5244396d1aa9acd9934022e8769319f4463a32",
+      "latestVersion": "1.3.1",
+      "manifestUrl": "https://github.com/Instancium/Argon/releases/download/v1.3.1/manifest.json",
+      "signatureUrl": "https://github.com/Instancium/Argon/releases/download/v1.3.1/manifest.sig",
+      "manifestSha256": "b944fdca36423e9f46ae7cec9b6e428cf687dc288dbdd58c98975550c2d48a49",
       "executable": "Instancium.Argon.exe",
       "launchProfile": "gui",
       "hardwareProfile": "any",

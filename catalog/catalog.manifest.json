@@ -3,12 +3,12 @@
   "alg": "ed25519",
   "kid": "release-2026-11",
   "product": "Instancium.Catalog",
-  "version": "8.0.0",
-  "issuedAt": "2026-12-15T17:30:33.77468+00:00",
+  "version": "9.0.0",
+  "issuedAt": "2026-12-16T17:57:26.4741565+00:00",
   "artifacts": [
     {
       "path": "catalog.json",
-      "sha256": "930dd406b8f735fe92294e367552399b201857e8adf1d5fa18dda8520ec3e282",
+      "sha256": "c7cb209cfc34c4e68a212b53028b0aa84fb93c3d2966453a02606e28c2322d1f",
       "size": 1891
     }
   ]
