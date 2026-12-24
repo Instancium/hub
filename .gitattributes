@@ -70,3 +70,9 @@
 *.pub binary
 *.manifest.json binary
 manifest.json binary
+
+catalog/catalog.json -text
+catalog/catalog.manifest.json -text
+catalog/catalog.sig -text
+keys/*.cert -text
+keys/*.pub -text
